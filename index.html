@@ -1,1 +1,349 @@
-Hello
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guru Bhat</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    color:#333;
+}
+
+header{
+    background:#c8102e;
+    color:white;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1529107386315-e1a2ed48a620');
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:700px;
+}
+
+.btn{
+    background:#c8102e;
+    color:white;
+    padding:14px 30px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:25px;
+    display:inline-block;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#c8102e;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:10px;
+}
+
+.policies{
+    background:#f5f5f5;
+}
+
+.policy-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.volunteer{
+    background:#c8102e;
+    color:white;
+    text-align:center;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#c8102e;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    header{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h2>Guru Bhat</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#policies">Policies</a>
+        <a href="#volunteer">Volunteer</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Building a Stronger Canada Together</h1>
+    <p>
+        Dedicated to affordable housing, stronger healthcare,
+        sustainable growth, and creating opportunities for every family.
+    </p>
+    <a href="#volunteer" class="btn">Join the Campaign</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">Meet Oakwood Guru	</h2>
+    <div class="about">
+        <img src="oakwoodguru.jpg" alt="Guru Bhat">
+        <div>
+            <h3>My Commitment to Ward 4</h3>
+            <p>
+                Local Issues. Honest Answers. Real Follow-Up
+            </p>
+            <br>
+            <p>
+                Ward 4 is made up of rural villages, lake communities, farming families, seniors, small businesses, commuters, young families, children, and long-time residents. Every part of Ward 4 deserves to be heard, respected, and properly represented.
+From Oakwood and Little Britain to Woodville, Sonya, Ball Point, Washburn Island, Valentia, Mariposa, and the Ball Point and Washburn Island area, I am running to be a councillor who will listen, follow up, and focus on practical local issues that affect people every day.
+</p>
+<br>
+<p>
+Roads, Wells, Septic, Ditches, Culverts, and Rural Infrastructure
+</p>
+<br>
+<p>
+
+Ward 4 is a rural ward. Many homes and properties depend on wells, septic systems, ditches, culverts, rural roads, and private services. Not every area has municipal water or sewer, and large infrastructure promises can be costly and difficult. I will not make false promises.
+•	Push for clear answers, better communication, and stronger follow-up on roads, ditches, culverts, flooding concerns, stormwater, wells, septic concerns, and rural service levels.
+•	Ask the right questions at City Hall and help residents understand what options may be available.
+•	Work for answers, timelines, and respect when residents raise local infrastructure concerns.
+</p>
+<br>
+<p>
+Ball Point, Washburn Island Area, and Shoreline Communities
+</p>
+<br>
+<p>
+Our lake communities are a major part of Ward 4. Residents around Ball Point, Washburn Island, Valentia, and the surrounding shoreline area care deeply about water quality, shoreline protection, weeds, algae, septic concerns, stormwater runoff, boat access, and responsible lake management.
+•	Support practical action to protect the Ball Point and Washburn Island shoreline area and give lake residents a stronger voice at City Hall.
+•	Keep lake communities informed with regular communication and proper follow-up after election time.
+</p>
+<br>
+<p>
+Seniors, Safety, and Community Support
+</p>
+<br>
+<p>
+Ward 4 has many seniors and long-time residents who want to stay in their homes, stay connected, and feel safe. Seniors deserve respect, support, and a councillor who will listen.
+•	Improve communication about senior services, accessibility, transportation options, recreation opportunities, fraud prevention, and elder-abuse awareness.
+•	Work with police, community organizations, seniors groups, and residents on education, prevention, and communication around scams, theft, property crime, and rural safety.
+•	City Hall cannot replace the police, but councillors can help bring the right people together and make sure community concerns are heard.
+</p>
+<br>
+<p>
+Working Families, Child Care, Parks, and Youth Programs
+</p>
+<br>
+<p>
+Many Ward 4 parents leave early and drive long distances for work, sometimes 100 to 150 kilometres a day. Reliable child care, before-school and after-school programs, summer programs, and safe activities for children are real needs.
+•	Advocate for more licensed child-care spaces, home-based child-care options, and before/after-school programs closer to home.
+•	Work with City staff, school boards, child-care providers, community groups, and other levels of government to explore practical partnerships.
+•	Support better playgrounds, park upgrades, safe recreation spaces, sports, arts, music, tutoring, coding, robotics, AI learning, leadership programs, summer camps, and youth activities.
+</p>
+<br>
+<p>
+Small Business, Farming, and the Local Economy
+</p>
+<br>
+<p>
+As a small business owner, I understand rising costs, staffing challenges, supply issues, taxes, permits, red tape, and household budgets. Farmers, tradespeople, contractors, local workers, and small businesses are the backbone of Ward 4.
+•	Bring a practical business voice to council.
+•	Support decisions that help local businesses, farms, and working families survive and grow.
+•	Focus on responsible spending and better value for taxpayers.
+</p>
+<br>
+<p>
+Ward 4 Community Access Point
+</p>
+<br>
+<p>
+If elected, I will use my local Oakwood business connection in a positive way by creating a Ward 4 Community Access Point where residents can bring concerns, ask questions, share local issues, and get help connecting with the right City department or service.
+This will not replace City Hall, but it will give residents a local place to be heard on roads, bylaws, permits, parks, seniors support, community safety, child care, wells, septic, lake issues, and local services. I will help guide concerns to the right place and follow up where possible.
+</p>
+<br>
+<p>
+Monthly Ward 4 Community Roundtable
+</p>
+<br>
+<p>
+Along with the Community Access Point, I will hold a Ward 4 Monthly Community Roundtable in different parts of the ward. Residents should not only hear from their councillor during election time.
+•	Meetings will rotate across Oakwood, Little Britain, Woodville, Sonya, Ball Point, Washburn Island, Valentia, Mariposa, and surrounding rural areas.
+•	Some meetings may focus on seniors, roads and rural infrastructure, Ball Point and Washburn Island area, child care, youth programs, parks, small business, farming, and community safety.
+</p>
+<br>
+<p>
+My Promise
+</p>
+<br>
+<p>
+Ward 4 should be a place where families can grow, children can learn, seniors can feel safe, small businesses can survive, farmers are respected, lake communities are protected, and residents can stay connected.
+My promise is simple: I will be available, I will listen, I will follow up, and I will keep residents informed.
+I am running to be a strong local voice for Ward 4 — focused on local issues, honest answers, real follow-up, and practical solutions.
+
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="policies" class="policies">
+    <h2 class="section-title">Key Priorities</h2>
+
+    <div class="policy-grid">
+        <div class="card">
+            <h3>🏠 Affordable Housing</h3>
+            <p>Increase housing supply and support first-time home buyers.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏥 Healthcare</h3>
+            <p>Reduce wait times and improve access to family doctors.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Environment</h3>
+            <p>Invest in clean energy and sustainable infrastructure.</p>
+        </div>
+
+        <div class="card">
+            <h3>💼 Jobs & Economy</h3>
+            <p>Support small businesses and create skilled jobs.</p>
+        </div>
+    </div>
+</section>
+
+<section id="volunteer" class="volunteer">
+    <h2>Join Our Movement</h2>
+    <p>Volunteer, donate, or help spread the message.</p>
+    <a href="#contact" class="btn">Get Involved</a>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact the Campaign</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>
+        Authorized by the Official Agent of Sarah Thompson Campaign.
+        © 2026 All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+document.querySelector("form").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Thank you for contacting the campaign!");
+});
+</script>
+
+</body>
+</html>
